@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Outfit', sans-serif;
+  color: #5f574e;
+  line-height: 1.6;
+}
+div {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f3e6d8; /* light beige */
+}
+article {
+  background-color: white;
+  max-width: 700px;
+  width: 100%;
+  padding: 2rem;
+  border-radius: 16px;
+}
+figure {
+  margin: 0;
+}
+
+figure img {
+  width: 100%;
+  display: block;
+  border-radius: 12px 12px 0 0;
+}
+h1 {
+  color: red;
+  font-size: 3rem;
+}
+.prep-time {
+  background-color: #fff1f5;
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin: 2rem 0;
+}
+.prep-time h2 {
+  color: #d6336c;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+.prep-time ul {
+  list-style: none;
+}
+.prep-time ul li {
+  margin-bottom: 0.5rem;
+}
+.ingredients {
+  margin-bottom: 2rem;
+}
+.ingredients h2 {
+  color: #d6336c;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+.ingredients ul {
+  list-style: none;
+}
+.ingredients ul li {
+  margin-bottom: 0.5rem;
+}
+.instructions {
+  margin-bottom: 2rem;
+}
+
+.instructions h2 {
+  color: #d6336c;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+.instructions ol {
+  padding-left: 1.5rem;
+}
+.instructions ol li {
+  margin-bottom: 0.5rem;
+}
+.instructions ol {
+  padding-left: 1.5rem;
+}
+.instructions ol li {
+  margin-bottom: 0.5rem;
+}
+.instructions li::marker {
+  font-weight: bold;
+  color: #7b284f;
+}
+.nutrition table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.nutrition th,
+.nutrition td { 
+  border: 1px solid #ddd;
+  padding: 0.75rem;
+  text-align: left;
+}
+.nutrition th {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+.nutrition td {
+  background-color: #fff1f5;
+}
+section > section {
+  margin-top: 2rem;
+}
+ul, ol {
+  padding-left: 1.5rem;
+}
+
+li {
+  line-height: 1.6;
+}
+div {
+  padding: 2rem 1rem;
+}
+
+
